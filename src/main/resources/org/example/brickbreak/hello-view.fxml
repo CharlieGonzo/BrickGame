@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Rectangle?>
+
+<AnchorPane fx:id="pane" focusTraversable="true" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" onKeyPressed="#move" onKeyReleased="#stop" prefHeight="600.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.brickbreak.HelloController">
+   <children>
+      <Rectangle fx:id="paddle" arcHeight="5.0" arcWidth="5.0" fill="DODGERBLUE" focusTraversable="true" height="19.0" layoutY="567.0" onKeyPressed="#move" onKeyReleased="#stop" stroke="BLACK" strokeType="INSIDE" width="127.0" />
+      <Circle fx:id="ball" fill="DODGERBLUE" layoutX="64.0" layoutY="554.0" radius="13.0" stroke="BLACK" strokeType="INSIDE" />
+   </children>
+</AnchorPane>
